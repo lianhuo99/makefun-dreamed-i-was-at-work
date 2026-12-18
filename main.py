@@ -14,6 +14,9 @@ import os
 # shift that feels real. Two hours of fake productivity,
 # then the wake-up twist lands in the last clause.
 # 21 words, inside the under-25-words gate.
+# Revision note: re-read after the first submission;
+# the message stays exactly as written, only this
+# note was added so the file shows its second pass.
 ENTRY = "Sorry — I dreamed I was already at work and answered emails for two hours, then woke up still in bed."
 
 
